@@ -1,0 +1,6 @@
+# Cisco's proprietary installer and generated packages
+*.deb
+*.pkg.tar.*
+/src/
+/pkg/
+/squashfs-root/

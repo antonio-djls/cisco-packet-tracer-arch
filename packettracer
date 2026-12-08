@@ -1,0 +1,8 @@
+#!/bin/bash
+set -e
+ptroot=/opt/cisco-packet-tracer
+export PT9HOME="$ptroot"
+export LD_LIBRARY_PATH="$ptroot/opt/pt/bin:$ptroot/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export QT_QUICK_BACKEND=auto
+cd "$ptroot/opt/pt/bin"
+exec ./PacketTracer "$@"
