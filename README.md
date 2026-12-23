@@ -1,19 +1,19 @@
-## Instalação do Cisco Packet Tracer no Arch Linux e Omarchy
+## Install Cisco Packet Tracer on Arch Linux and Omarchy
 
-O `PKGBUILD` extrai o AppImage do instalador oficial do Ubuntu e gera um pacote para Arch Linux x86-64. O instalador e os arquivos da Cisco ficam no seu computador.
+The `PKGBUILD` extracts the AppImage from the official Ubuntu installer and builds an Arch Linux package for x86-64. The installer and extracted Cisco files stay on your computer.
 
-1. Instale o `base-devel`, se necessário.
+1. Install `base-devel` if needed.
 
    ```bash
    sudo pacman -S --needed base-devel
    ```
 
-2. Baixe o `CiscoPacketTracer_901_Ubuntu_64bit.deb` pela [Cisco Networking Academy](https://www.netacad.com/) e coloque o arquivo na mesma pasta do `PKGBUILD`.
-3. Nessa pasta, gere e instale o pacote.
+2. Download `CiscoPacketTracer_901_Ubuntu_64bit.deb` from [Cisco Networking Academy](https://www.netacad.com/) and place it in the same directory as the `PKGBUILD`.
+3. Build and install the package from that directory.
 
    ```bash
    makepkg -s
    sudo pacman -U ./cisco-packet-tracer-9.0.1-1-x86_64.pkg.tar.zst
    ```
 
-Abra **Cisco Packet Tracer** pelo menu ou rode `packettracer` no terminal e entre com sua conta Cisco.
+Open **Cisco Packet Tracer** from the application menu or run `packettracer` in a terminal, then sign in with your Cisco account.
